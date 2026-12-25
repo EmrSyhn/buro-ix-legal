@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Büro IX — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --paper: #f3ead8;
+      --blotter: #e5d7bc;
+      --ink: #2b2520;
+      --muted: #6b5e51;
+      --gold: #c69c4a;
+      --approve: #4f6f52;
+      --reject: #8f3434;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: linear-gradient(180deg, #a78962 0%, #b89b74 50%, #a78962 100%);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      padding: 28px 24px 36px;
+      box-shadow: 0 18px 40px rgba(43, 37, 32, 0.25);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    h1 { margin: 0; font-size: 26px; letter-spacing: 0.02em; }
+    .subtitle {
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .lang-btn {
+      cursor: pointer;
+      border: 1.5px solid var(--ink);
+      background: var(--blotter);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .lang-btn.active {
+      background: var(--approve);
+      color: var(--paper);
+      border-color: var(--approve);
+    }
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed rgba(107, 94, 81, 0.45);
+    }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .callout {
+      background: var(--blotter);
+      border-left: 4px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 4px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    a { color: var(--reject); }
+    footer {
+      margin-top: 32px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(43, 37, 32, 0.25);
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+    @media (max-width: 520px) {
+      .sheet { padding: 22px 16px 28px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header>
+      <div>
+        <h1 id="page-title">Büro IX — Gizlilik Politikası</h1>
+        <div class="subtitle" id="page-sub">Kazloz Studio • com.kazlozstudio.buroix • Son güncelleme: 25 Aralık 2026</div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-btn active" id="btn-tr" type="button" onclick="setLang('tr')">TR</button>
+        <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <article id="content-tr">
+      <div class="callout">
+        <strong>Özet:</strong> Büro IX (<em>Bureau IX: Arcane Desk</em>) hesap açmanızı istemez, adınızı/adresinizi toplamaz ve oyun ilerlemenizi öncelikle cihazınızda saklar. Yalnızca oyun deneyimini iyileştirmek, hataları düzeltmek ve isteğe bağlı ödüllü/gün sonu reklamları göstermek için aşağıda belirtilen Google hizmetleri kullanılır.
+      </div>
+
+      <h2>1. Veri Sorumlusu</h2>
+      <p>Bu gizlilik politikası, <strong>Kazloz Studio</strong> tarafından geliştirilen <strong>Büro IX</strong> mobil uygulaması (paket kimliği: <code>com.kazlozstudio.buroix</code>) için geçerlidir.</p>
+      <p>İletişim: <a href="mailto:support@kazlozstudio.com">support@kazlozstudio.com</a></p>
+
+      <h2>2. Toplanan ve İşlenen Veriler</h2>
+      <p>Oyun içinde doğrudan ad, e-posta, telefon numarası veya konum bilgisi <strong>toplamıyoruz</strong>. Ancak aşağıdaki yerel ve üçüncü taraf veriler işlenebilir:</p>
+      <ul>
+        <li><strong>Cihaz İçi Oyun Verileri:</strong> Hikaye ilerlemesi, açılan sonlar, yüksek skorlar, günlük seri (streak), ses/dil ayarları ve öğretici bayrakları yalnızca cihazınızda (<code>SharedPreferences</code>) saklanır. Uygulamayı sildiğinizde bu veriler silinir.</li>
+        <li><strong>Kullanım Analitiği (Firebase Analytics):</strong> Mod başlangıçları, tamamlanan vardiyalar, kullanılan araçlar, reklam etkileşimleri ve anonim uygulama kullanım istatistikleri.</li>
+        <li><strong>Hata ve Çökme Raporları (Firebase Crashlytics):</strong> Uygulama hatalarını tespit edip düzeltmek amacıyla cihaz modeli, işletim sistemi sürümü ve teknik hata kayıtları (stack trace).</li>
+        <li><strong>Reklam Hizmetleri (Google AdMob &amp; UMP):</strong> Banner reklam yoktur. İsteğe bağlı ödüllü reklamlar (<em>Büyüteç, Hata Silgisi, Fazla Mesai</em>) ve sınırlı gün sonu geçiş reklamları için Google AdMob tarafından reklam kimliği (AAID/IDFA), IP adresi ve reklam etkileşim verileri işlenebilir.</li>
+        <li><strong>Oyun Hizmetleri (Google Play Games / Apple Game Center):</strong> İsteğe bağlı olarak başarımlar, skor tabloları ve bulut kayıt için platform hesabınız kullanılır.</li>
+      </ul>
+
+      <h2>3. Üçüncü Taraf Hizmetler ve Gizlilik Politikaları</h2>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik ve Güvenlik</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob / AdSense Politikaları</a></li>
+      </ul>
+
+      <h2>4. GDPR, KVKK ve İzin Yönetimi</h2>
+      <p>Avrupa Ekonomik Alanı (AEA), Birleşik Krallık, İsviçre ve Türkiye dahil ilgili bölgelerdeki kullanıcılar, reklam izinlerini ilk açılışta sunulan Google UMP (User Messaging Platform) onay formu üzerinden belirleyebilir.</p>
+      <p>Tercihlerinizi dilediğiniz zaman oyun içindeki <strong>Ayarlar → Reklam ve Gizlilik → Reklam Tercihlerini Yönet</strong> menüsünden değiştirebilir veya geri çekebilirsiniz.</p>
+
+      <h2>5. Çocukların Gizliliği</h2>
+      <p>Büro IX, 13 yaş altındaki çocuklardan bilerek kişisel veri toplamaz. Çocuğunuzun yanlışlıkla veri paylaştığını düşünüyorsanız yukarıdaki iletişim adresinden bize ulaşabilirsiniz.</p>
+
+      <h2>6. Veri Saklama ve Silme Haklarınız</h2>
+      <p>Cihaz içi kayıtlarınızı uygulamayı kaldırarak veya cihaz ayarlarından uygulama verilerini temizleyerek anında silebilirsiniz. Üçüncü taraf (Google Analytics, Crashlytics, AdMob) verileri ilgili sağlayıcıların saklama politikalarına tabidir. KVKK (6698 sayılı Kanun) ve GDPR kapsamındaki bilgi edinme, düzeltme ve silme talepleriniz için <a href="mailto:support@kazlozstudio.com">support@kazlozstudio.com</a> adresine yazabilirsiniz.</p>
+
+      <h2>7. Değişiklikler</h2>
+      <p>Bu politika zaman zaman güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır ve üstteki tarih alanı yenilenir.</p>
+    </article>
+
+    <article id="content-en" class="hidden" lang="en">
+      <div class="callout">
+        <strong>Summary:</strong> Büro IX (<em>Bureau IX: Arcane Desk</em>) does not require an account, does not ask for your name or address, and stores game progress primarily on your device. Only the Google services listed below are used for analytics, crash reporting, optional cloud achievements, and non-banner ads.
+      </div>
+
+      <h2>1. Data Controller</h2>
+      <p>This Privacy Policy applies to the <strong>Büro IX</strong> mobile application (package/bundle ID: <code>com.kazlozstudio.buroix</code>), developed by <strong>Kazloz Studio</strong>.</p>
+      <p>Contact: <a href="mailto:support@kazlozstudio.com">support@kazlozstudio.com</a></p>
+
+      <h2>2. Data Collected and Processed</h2>
+      <p>We do <strong>not</strong> directly collect your name, email, phone number, or precise location. The following local and third-party data may be processed:</p>
+      <ul>
+        <li><strong>Local Game Data:</strong> Story progress, unlocked endings, high scores, daily streak, audio/language preferences, and tutorial flags are stored locally on your device (<code>SharedPreferences</code>). Uninstalling the app removes this local data.</li>
+        <li><strong>Usage Analytics (Firebase Analytics):</strong> Mode starts, completed shifts, tool usage, ad interaction outcomes, and anonymous usage statistics.</li>
+        <li><strong>Crash Diagnostics (Firebase Crashlytics):</strong> Device model, OS version, and technical crash logs (stack traces) strictly to diagnose and fix bugs.</li>
+        <li><strong>Advertising (Google AdMob &amp; UMP):</strong> There are no banner ads. For optional rewarded ads (<em>Lens, Eraser, Overtime</em>) and limited day-end interstitial ads, Google AdMob may process advertising identifiers (AAID/IDFA), IP address, and ad interaction metrics.</li>
+        <li><strong>Gaming Services (Google Play Games / Apple Game Center):</strong> Optionally used for achievements, leaderboards, and cloud save snapshots under your platform account.</li>
+      </ul>
+
+      <h2>3. Third-Party Privacy Policies</h2>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Policies</a></li>
+      </ul>
+
+      <h2>4. GDPR, KVKK &amp; Consent Management</h2>
+      <p>Users in applicable regions (including the EEA, UK, Switzerland, and Türkiye) can manage ad consent preferences through the Google User Messaging Platform (UMP) consent prompt shown on launch.</p>
+      <p>You may review, update, or withdraw your consent at any time via <strong>Settings → Ads &amp; Privacy → Manage Ad Privacy</strong> inside the game.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Büro IX does not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us using the email above.</p>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>You can delete all local game data immediately by clearing app storage or uninstalling the app. Third-party telemetry and advertising data are governed by each provider's retention schedule. For GDPR/KVKK access or deletion requests, please email <a href="mailto:support@kazlozstudio.com">support@kazlozstudio.com</a>.</p>
+
+      <h2>7. Updates</h2>
+      <p>We may update this Privacy Policy periodically. The latest version will always be published on this page with the updated date above.</p>
+    </article>
+
+    <footer>
+      <a href="/">← Büro IX</a> • © 2026 Kazloz Studio
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'Büro IX — Gizlilik Politikası'
+        : 'Bureau IX — Privacy Policy';
+      document.getElementById('page-sub').textContent = isTr
+        ? 'Kazloz Studio • com.kazlozstudio.buroix • Son güncelleme: 25 Aralık 2026'
+        : 'Kazloz Studio • com.kazlozstudio.buroix • Last updated: December 25, 2026';
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

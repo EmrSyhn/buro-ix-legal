@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Büro IX — Bureau IX: Arcane Desk</title>
+  <style>
+    :root {
+      --paper: #f3ead8;
+      --blotter: #e5d7bc;
+      --ink: #2b2520;
+      --muted: #6b5e51;
+      --gold: #c69c4a;
+      --approve: #4f6f52;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: linear-gradient(180deg, #a78962 0%, #b89b74 50%, #a78962 100%);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .sheet {
+      width: min(560px, 100%);
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      padding: 36px 28px;
+      box-shadow: 0 18px 40px rgba(43, 37, 32, 0.28);
+      text-align: center;
+    }
+    .seal {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1.5px solid var(--gold);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-family: "Courier New", monospace;
+      font-weight: 700;
+    }
+    h1 { margin: 0 0 8px; font-size: 36px; letter-spacing: 0.04em; }
+    p { margin: 0 0 24px; color: var(--muted); line-height: 1.6; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--approve);
+      color: var(--paper);
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-family: "Courier New", monospace;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 14px;
+    }
+    .meta {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      font-family: "Courier New", monospace;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="seal">Yüksek Sırlar ve Ruhsat Dairesi</div>
+    <h1>BÜRO IX</h1>
+    <p>Fantastik bürokrasi evrak ve kural kontrolü mobil oyunu.<br><em>Bureau IX: Arcane Desk — Mobile Game</em></p>
+    <a class="btn" href="/privacy">GİZLİLİK POLİTİKASI / PRIVACY POLICY</a>
+    <div class="meta">Kazloz Studio • com.kazlozstudio.buroix</div>
+  </main>
+</body>
+</html>
